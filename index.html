@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
+    <title>Virtual Autism</title>
+    <link rel="stylesheet" href="../Home/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+<div class="mobile-frame">
+    
+ 
+
+<div class="timer-box">
+
+    <!-- timer -->
+    <div id="timerView">
+
+        <div class="tabs">
+            <div class="tab active" onclick="switchMode(0)">Play</div>
+            <div class="tab" onclick="switchMode(1)">Break</div>
+            <div class="tab" onclick="switchMode(2)">Play</div>
+        </div>
+
+        <div class="time" id="display">20:00</div>
+ 
+        <div class="controls">
+            <button class="icon" onclick="resetTimer()">
+                <img src="ar.png" alt="timer">
+            </button>
+
+            <button class="start-btn" id="startBtn" onclick="toggleTimer()">Start</button>
+
+            <button class="icon" onclick="openSettings()">
+                <img src="set.png" alt="settings">
+            </button>
+        </div>
+
+    </div> 
+
+    <!-- settings(timer) -->
+    <div id="settingsView">
+
+        <div class="settings-header" onclick="closeSettings()">‹ Settings</div>
+
+        <div class="settings-labels">
+            <span>Play</span>
+            <span>Break</span>
+            <span>Play</span>
+        </div>
+
+        <div class="settings-inputs">
+            <input type="number" id="play1" value="20">
+            <input type="number" id="breakTime" value="5">
+            <input type="number" id="play2" value="20">
+        </div>
+
+        <button class="set-btn" onclick="setTime()">SET</button>
+
+    </div>
+
+</div> 
+
+    
+<!-- quest -->
+    <section class="recommend">
+        <div class="recommend-box" id="card">
+            <div class="pic-name">
+                <h1 class="name">playground</h1>
+                <img src="pic.jpg" alt="playground" class="picture">
+            </div>
+            <div class="article">
+                <p class="content short-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea ...</p>
+                <p class="content full-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ksnjcvgeGWDkbwejvhker nflkrgjerkhgerjewoifjoighiejfoaehifjihjgoFJE OJFIKOEAJLJEROLOJGOVJROJGEK;IRJNAoeroejjrekkrpgjoke'Jfkgkr jgkenemvlmljlglmrlgnkglrjkgro</p>
+
+                <div class="stars" id="ratingStars">
+                    <span class="star" data-value="1">★</span>
+                    <span class="star" data-value="2">★</span>
+                    <span class="star" data-value="3">★</span>
+                    <span class="star" data-value="4">★</span>
+                    <span class="star" data-value="5">★</span>
+                </div>
+
+
+                <button class="readmore" id="readMoreBtn">READ MORE</button>
+                <button class="close-btn" id="closeBtn">Close</button>
+            </div>
+        </div>
+        
+    </section>
+
+
+
+    <div class="navbar">
+        <div class="circle">
+            <div class="ellipse">
+                <img src="../assets/Icon/Ellipse 2.svg">
+            </div>
+        </div>
+        <div class="nav-item active" data-index="0">
+            <img src="../assets/Icon/Home.svg">
+           <b> <span>Home</span></b>
+           
+        </div>
+
+        <div class="nav-item" data-index="1">
+            <img src="../assets/Icon/Quest.svg">
+            <b><span>Quest</span></b>
+        </div>
+
+        <div class="nav-item" data-index="2">
+            <img src="../assets/Icon/History.svg">
+            <b><span>History</span></b>
+        </div>
+
+        <div class="nav-item" data-index="3">
+            <img src="../assets/Icon/Booking.svg">
+            <b><span>Booking</span></b>
+        </div>
+    </div>
+
+</div>  
+
+    
+<script src="../Home/home.js"></script>
+
+</body>
+
+</html>
